@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://saiganesh.online"><img src="https://img.shields.io/badge/Portfolio-saiganesh.online-1b1f24?style=for-the-badge&labelColor=07080a" alt="Portfolio: saiganesh.online"></a>
-  <a href="https://saiganesh.online/work"><img src="https://img.shields.io/badge/Case%20studies-13%20projects-1b1f24?style=for-the-badge&labelColor=07080a" alt="Case studies: 13 projects"></a>
-  <a href="mailto:hello@saiganesh.online"><img src="https://img.shields.io/badge/Email-hello%40saiganesh.online-1b1f24?style=for-the-badge&labelColor=07080a" alt="Email: hello@saiganesh.online"></a>
-  <a href="https://www.linkedin.com/in/sai-ganesh-versa-sync-studios"><img src="https://img.shields.io/badge/LinkedIn-Sai%20Ganesh-1b1f24?style=for-the-badge&labelColor=07080a" alt="LinkedIn: Sai Ganesh"></a>
+  <a href="https://saiganesh.online"><img src="assets/link-portfolio.svg" alt="Portfolio: saiganesh.online" height="40"></a>
+  <a href="https://saiganesh.online/work"><img src="assets/link-case-studies.svg" alt="13 case studies" height="40"></a>
+  <a href="mailto:hello@saiganesh.online"><img src="assets/link-email.svg" alt="Email: hello@saiganesh.online" height="40"></a>
+  <a href="https://www.linkedin.com/in/sai-ganesh-versa-sync-studios"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="40"></a>
 </p>
 
 <br>
@@ -51,7 +51,9 @@ Principal product engineer and founder at Versa Sync Studios since February 2023
 <a href="https://github.com/supabase/cli/pull/5423"><img src="assets/open-source.svg" alt="Merged into the Supabase CLI: fix(cli): read Go Windows credentials via findCredentials. In Supabase CLI 2.103.0 on Windows, login succeeded but commands that need the access token could not read it. I reported the regression, traced it to how the CLI read credentials saved in its Go format, and sent the fix with a unit test. A Supabase engineer approved and merged it the next day." width="100%"></a>
 
 <p align="center">
-  <a href="https://github.com/supabase/cli/pull/5423">Pull request #5423</a> · <a href="https://github.com/supabase/cli/issues/5415">Issue #5415</a> · <a href="https://github.com/supabase/cli">supabase/cli</a>
+  <a href="https://github.com/supabase/cli/pull/5423"><img src="assets/link-pull-request.svg" alt="Pull request #5423, merged" height="40"></a>
+  <a href="https://github.com/supabase/cli/issues/5415"><img src="assets/link-issue-5415.svg" alt="Issue #5415, closed" height="40"></a>
+  <a href="https://github.com/supabase/cli"><img src="assets/link-repository.svg" alt="supabase/cli" height="40"></a>
 </p>
 
 <br>
