@@ -18,7 +18,7 @@
 
 <img src="assets/title-about.svg" alt="About" width="100%">
 
-Principal product engineer and founder at Versa Sync Studios since February 2023. I no longer take client projects, and I am focused on joining a team full time. I start from the business problem and choose the technology last.
+Product engineer and founder at Versa Sync Studios since February 2023. I no longer take client projects, and I am focused on joining a team full time. I start from the business problem and choose the technology last.
 
 2,402 contributions on GitHub in the last year, 98% of them in private repositories. The code behind most of the projects below belongs to the businesses that run on it, so each card links to a case study with its architecture, the decisions behind it and what it does today.
 
